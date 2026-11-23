@@ -1,0 +1,98 @@
+{
+  "format_version": 1,
+  "id": "road-and-track-presents-the-need-for-speed-psx",
+  "name": "Road & Track Presents - The Need for Speed",
+  "kind": "recomp",
+  "platform": "psx",
+  "source_repo": "road-and-track-presents-the-need-for-speed-recomp",
+  "rom_identity": {
+    "crc32": [
+      "03e6ed81"
+    ],
+    "md5": [
+      "0f12800b1b211487a7bab3f7215c44c6"
+    ],
+    "sha1": [
+      "514942662aee83d8332c7e2a312aaa7b48690743"
+    ],
+    "disc_serials": [
+      "SLUS-00204"
+    ],
+    "sizes": [
+      640143840
+    ],
+    "filenames": [
+      "Road & Track Presents - The Need for Speed (USA).cue",
+      "Road & Track Presents - The Need for Speed (USA).bin"
+    ],
+    "track_counts": [
+      1
+    ],
+    "disc_fps": [
+      "379ddd044999cacb422cf77311a7239a78b0038bab6d8c3bf1b98f0b0e71cd35"
+    ],
+    "require_cue": true
+  },
+  "rom_extensions": [
+    ".cue",
+    ".bin",
+    ".chd"
+  ],
+  "bios_identity": {
+    "required": true,
+    "name": "SCPH1001.BIN",
+    "profile": "SCPH1001",
+    "crc32": [
+      "37157331"
+    ],
+    "md5": [
+      "924e392ed05558ffdb115408c263dccf"
+    ],
+    "sha1": [
+      "10155d8d6e6e832d6ea66db9bc098321fb5e8ebf"
+    ],
+    "sha256": [
+      "71af94d1e47a68c11e8fdb9f8368040601514a42a5a399cda48c7d3bff1e99d3"
+    ],
+    "sizes": [
+      524288
+    ],
+    "filenames": [
+      "SCPH1001.BIN"
+    ]
+  },
+  "release": {
+    "github": "alexbeavs-ps1-ports/road-and-track-presents-the-need-for-speed-recomp",
+    "allow_prerelease": false,
+    "asset_glob": {
+      "windows-x64": "road-and-track-presents-the-need-for-speed-*-windows-x64.zip",
+      "linux-x64": "road-and-track-presents-the-need-for-speed-*-linux-x64.zip",
+      "macos-arm64": "road-and-track-presents-the-need-for-speed-*-macos-arm64.zip",
+      "macos-x64": "road-and-track-presents-the-need-for-speed-*-macos-x64.zip"
+    }
+  },
+  "launch": {
+    "windows": "road_and_track_presents_the_need_for_speed.exe",
+    "linux": "road_and_track_presents_the_need_for_speed",
+    "macos": "road_and_track_presents_the_need_for_speed"
+  },
+  "build": {
+    "source": {
+      "github": "alexbeavs-ps1-ports/road-and-track-presents-the-need-for-speed-recomp",
+      "ref": ""
+    },
+    "toolchain": {
+      "id": "cmake-clang-v1",
+      "min_version": "1.0.14"
+    },
+    "generate": {
+      "engine": "psxrecomp",
+      "config": "game.toml"
+    },
+    "cmake": {
+      "build_dir": "build",
+      "target": "psx-runtime",
+      "config": "Release"
+    }
+  }
+}

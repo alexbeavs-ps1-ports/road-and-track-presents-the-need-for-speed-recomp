@@ -1,0 +1,13 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Road & Track Presents - The Need for Speed",
+  "system": "PS1",
+  "type": "recomp",
+  "toolchain": "psxrecomp",
+  "status": "exploring",
+  "project": "road-and-track-presents-the-need-for-speed-recomp",
+  "original": {
+    "region": "USA",
+    "serial": "SLUS-00204"
+  }
+}
